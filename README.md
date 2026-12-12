@@ -55,7 +55,7 @@ Replace this picture with your own. Take a screenshot of the home screen greetin
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+I asked AI to explain Flutter callbacks, setState, controller disposal, form validation, and compiler errors, and wrote all six TODOs myself.
 
 ## Next weeks
 
